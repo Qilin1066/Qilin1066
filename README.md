@@ -5,6 +5,8 @@
 
 ## 🎮 Native ports
 
+The ports are built with C++23 and use Vulkan 1.3 for graphics. They target 64-bit x86-64 and ARM64 systems, including Windows and Linux PCs and Intel and Apple silicon Macs. Some ports also support Raspberry Pi 4 and 5, iPhone and iPad, or Android devices.
+
 Open a project for supported platforms, game files and setup. Click its version badge to browse downloads.
 
 | Game | Source platform | Release | Stars | Downloads |
