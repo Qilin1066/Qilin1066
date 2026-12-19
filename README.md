@@ -3,8 +3,6 @@
 [![GitHub followers](https://img.shields.io/github/followers/Qilin1066?logo=github&label=followers)](https://github.com/Qilin1066?tab=followers)
 ![Total GitHub stars](https://img.shields.io/github/stars/Qilin1066?logo=github&label=total%20stars)
 
-I use static recompilation to bring console and arcade games to modern hardware as native ports. Depending on the project, that can mean ultrawide support, higher frame rates, or higher rendering resolutions.
-
 ## 🎮 Native ports
 
 Open a project for supported platforms, game files and setup. Click its version badge to browse downloads.
@@ -28,9 +26,3 @@ Open a project for supported platforms, game files and setup. Click its version 
 | [**Grabbed by the Ghoulies**](https://github.com/Qilin1066/GBTGhoulies--QilinRecomp) | Xbox | [![Latest release](https://img.shields.io/github/v/release/Qilin1066/GBTGhoulies--QilinRecomp?include_prereleases&label=)](https://github.com/Qilin1066/GBTGhoulies--QilinRecomp/releases) | ![Stars](https://img.shields.io/github/stars/Qilin1066/GBTGhoulies--QilinRecomp?label=) | ![Downloads](https://img.shields.io/github/downloads/Qilin1066/GBTGhoulies--QilinRecomp/total?label=) |
 | [**Barbie Horse Adventures: Wild Horse Rescue**](https://github.com/Qilin1066/BarbieWildHorseRescue--QilinRecomp) | Xbox | [![Latest release](https://img.shields.io/github/v/release/Qilin1066/BarbieWildHorseRescue--QilinRecomp?include_prereleases&label=)](https://github.com/Qilin1066/BarbieWildHorseRescue--QilinRecomp/releases) | ![Stars](https://img.shields.io/github/stars/Qilin1066/BarbieWildHorseRescue--QilinRecomp?label=) | ![Downloads](https://img.shields.io/github/downloads/Qilin1066/BarbieWildHorseRescue--QilinRecomp/total?label=) |
 | [**APB**](https://github.com/Qilin1066/ApbArcade--QilinRecomp) | Arcade | [![Latest release](https://img.shields.io/github/v/release/Qilin1066/ApbArcade--QilinRecomp?include_prereleases&label=)](https://github.com/Qilin1066/ApbArcade--QilinRecomp/releases) | ![Stars](https://img.shields.io/github/stars/Qilin1066/ApbArcade--QilinRecomp?label=) | ![Downloads](https://img.shields.io/github/downloads/Qilin1066/ApbArcade--QilinRecomp/total?label=) |
-
-## 🛠️ Built with
-
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
-![Vulkan](https://img.shields.io/badge/Vulkan-AC162C?logo=vulkan&logoColor=white)
-![SDL3](https://img.shields.io/badge/SDL3-1C4566)
