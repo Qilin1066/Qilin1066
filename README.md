@@ -5,9 +5,9 @@
 
 ## 🎮 Native ports
 
-The ports are built with C++23 and use Vulkan 1.3 for graphics. They target 64-bit x86-64 and ARM64 systems, including Windows and Linux PCs and Intel and Apple silicon Macs. Every project publishes ARM64 Linux and Android builds. The ARM64 Linux builds cover devices such as Raspberry Pi 4 and 5 with a compatible Vulkan 1.3 driver. The Mac launcher installs games on iPhone and iPad when that game has an iOS build.
+The ports are built with C++23 and use Vulkan 1.3 for graphics. Supported platforms and available downloads vary by project. Some projects offer ARM64 Linux or Android builds. On supported projects, the Mac launcher can build and install the game on iPhone or iPad.
 
-Open a project for supported platforms, game files and setup. Click its version badge to browse downloads.
+Open a project for supported platforms, game files and setup. Use its version badge to browse downloads. Titles that share a repository also share its release, star and download counts. Crash Tag Team Racing, Dark Summit, Scarface: The World Is Yours, and The Simpsons: Hit & Run are experimental titles in the Road Rage repository.
 
 | Game | Source platform | Release | Stars | Downloads |
 | --- | --- | --- | ---: | ---: |
